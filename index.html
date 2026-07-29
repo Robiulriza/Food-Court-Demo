@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rosona Mohol - Authentic Food Court</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top bg-white">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Rosona<span>Mohol</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="branches.html">Branches</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item">
+                        <div class="cart-icon-wrapper" onclick="window.location.href='menu.html'">
+                            <i class="bi bi-cart3"></i>
+                        </div>
+                    </li>
+                </ul>
+                <a href="menu.html" class="btn btn-primary-red ms-lg-3 mt-2 mt-lg-0">Order Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content">
+                    <h1 class="hero-title fade-in-up">Taste the Authentic <span>Kacchi Biryani</span></h1>
+                    <p class="hero-subtitle fade-in-up">Experience the rich flavors of traditional Basmati Kacchi, slow-cooked to perfection with premium spices and tender meat.</p>
+                    <div class="fade-in-up hero-buttons">
+                        <a href="menu.html" class="btn btn-primary-red">Explore Menu</a>
+                        <a href="contact.html" class="btn btn-outline-red">Reservation</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0">
+                    <div class="hero-img-wrapper fade-in-up">
+                        <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80" alt="Basmati Kacchi Biryani" class="hero-img">
+                        <div class="hero-badge">Chef's Special</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section-padding" style="background: var(--gray-light);">
+        <div class="container">
+            <div class="section-title fade-in-up">
+                <h2>Why Choose Rosona Mohol</h2>
+                <div class="line"></div>
+                <p class="subtitle">We serve happiness on every plate</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 fade-in-up">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="bi bi-award-fill"></i>
+                        </div>
+                        <h4>Premium Quality</h4>
+                        <p>We use only the finest Basmati rice and freshest ingredients sourced daily from trusted suppliers.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 fade-in-up">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="bi bi-fire"></i>
+                        </div>
+                        <h4>Authentic Recipe</h4>
+                        <p>Our Kacchi Biryani follows a generations-old recipe, slow-cooked in traditional handi for 4 hours.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 fade-in-up">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="bi bi-clock-history"></i>
+                        </div>
+                        <h4>Fast Service</h4>
+                        <p>Hot and fresh food delivered to your table within minutes. Your time matters to us.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Menu Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title fade-in-up">
+                <h2>Our Signature Dishes</h2>
+                <div class="line"></div>
+                <p class="subtitle">Handpicked favorites from our kitchen</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 fade-in-up">
+                    <div class="food-card">
+                        <div class="card-img-wrapper">
+                            <span class="category-badge">Bestseller</span>
+                            <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=600&q=80" alt="Basmati Kacchi">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Basmati Kacchi Biryani</h5>
+                            <p class="text-muted mb-2">Aromatic basmati rice with tender mutton, slow-cooked in traditional spices.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">৳450</span>
+                                <a href="menu.html" class="btn btn-sm btn-outline-danger rounded-pill">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 fade-in-up">
+                    <div class="food-card">
+                        <div class="card-img-wrapper">
+                            <span class="category-badge">Popular</span>
+                            <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=600&q=80" alt="Chicken Biryani">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Chicken Tikka Biryani</h5>
+                            <p class="text-muted mb-2">Grilled chicken tikka layered with fragrant rice and special masala.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">৳380</span>
+                                <a href="menu.html" class="btn btn-sm btn-outline-danger rounded-pill">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 fade-in-up">
+                    <div class="food-card">
+                        <div class="card-img-wrapper">
+                            <span class="category-badge">New</span>
+                            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80" alt="Beef Tehari">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Beef Tehari</h5>
+                            <p class="text-muted mb-2">Spicy beef chunks with mustard-flavored rice, a Dhaka classic.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">৳320</span>
+                                <a href="menu.html" class="btn btn-sm btn-outline-danger rounded-pill">View Details</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5 fade-in-up">
+                <a href="menu.html" class="btn btn-primary-red">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section-padding" style="background: var(--hero-bg-dark); color: #fff;">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-6 col-md-3 fade-in-up">
+                    <div class="stat-box">
+                        <h3>15+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 fade-in-up">
+                    <div class="stat-box">
+                        <h3>50K+</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 fade-in-up">
+                    <div class="stat-box">
+                        <h3>8</h3>
+                        <p>Branches</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 fade-in-up">
+                    <div class="stat-box">
+                        <h3>120+</h3>
+                        <p>Menu Items</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section-padding" style="background: var(--gray-light);">
+        <div class="container">
+            <div class="section-title fade-in-up">
+                <h2>What Our Customers Say</h2>
+                <div class="line"></div>
+                <p class="subtitle">Real reviews from real food lovers</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 fade-in-up">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p>"The best Kacchi Biryani I have ever tasted outside of Dhaka! The meat was incredibly tender and the rice was perfectly aromatic."</p>
+                        <img src="https://i.pravatar.cc/150?img=11" alt="Customer" class="client-img">
+                        <h5>Rahim Ahmed</h5>
+                        <small>Regular Customer</small>
+                    </div>
+                </div>
+                <div class="col-md-4 fade-in-up">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p>"Rosona Mohol never disappoints. Their Beef Tehari reminds me of my grandmother's cooking. Absolutely authentic flavors!"</p>
+                        <img src="https://i.pravatar.cc/150?img=5" alt="Customer" class="client-img">
+                        <h5>Fatima Khan</h5>
+                        <small>Food Blogger</small>
+                    </div>
+                </div>
+                <div class="col-md-4 fade-in-up">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+                        <p>"Great ambiance, excellent service, and the Chicken Tikka Biryani is to die for. My go-to place for family dinners."</p>
+                        <img src="https://i.pravatar.cc/150?img=3" alt="Customer" class="client-img">
+                        <h5>Imran Hossain</h5>
+                        <small>Verified Customer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 fade-in-up">
+                    <h2 class="fw-bold mb-3">Ready to Taste the Best?</h2>
+                    <p class="text-muted mb-0">Visit any of our branches or order online for a delicious experience delivered to your doorstep.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-4 mt-lg-0 fade-in-up">
+                    <a href="contact.html" class="btn btn-primary-red">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a href="index.html" class="footer-brand">Rosona<span>Mohol</span></a>
+                    <p>Serving authentic flavors since 2009. We bring the taste of traditional cuisine to your table with love and care.</p>
+                    <div class="footer-social mt-3">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="branches.html">Branches</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5>Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h5>Contact Info</h5>
+                    <ul class="footer-links">
+                        <li><i class="bi bi-geo-alt-fill me-2"></i> 123 Food Street, Dhaka</li>
+                        <li><i class="bi bi-telephone-fill me-2"></i> +880 1234-567890</li>
+                        <li><i class="bi bi-envelope-fill me-2"></i> info@rosonamohol.com</li>
+                        <li><i class="bi bi-clock-fill me-2"></i> 10:00 AM - 11:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Rosona Mohol. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Hotline -->
+    <a href="tel:+8801234567890" class="btn-hotline rounded-pill">
+        <i class="bi bi-telephone-fill"></i> Hotline
+    </a>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

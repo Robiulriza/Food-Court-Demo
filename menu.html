@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu - Rosona Mohol</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top bg-white">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Rosona<span>Mohol</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="branches.html">Branches</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item">
+                        <div class="cart-icon-wrapper" onclick="openCart()">
+                            <i class="bi bi-cart3"></i>
+                            <span class="cart-badge" style="display:none">0</span>
+                        </div>
+                    </li>
+                </ul>
+                <a href="contact.html" class="btn btn-primary-red ms-lg-3 mt-2 mt-lg-0">Reservation</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Menu</h1>
+            <p>Explore our wide range of authentic dishes</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section-padding" style="background: var(--gray-light);">
+        <div class="container">
+            <div class="section-title fade-in-up">
+                <h2>Delicious Offerings</h2>
+                <div class="line"></div>
+                <p class="subtitle">Something special for every craving</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="menu-filter fade-in-up">
+                <button class="active" data-filter="all">All Items</button>
+                <button data-filter="biryani">Biryani</button>
+                <button data-filter="kacchi">Kacchi</button>
+                <button data-filter="curry">Curry</button>
+                <button data-filter="dessert">Dessert</button>
+                <button data-filter="beverage">Beverage</button>
+            </div>
+
+            <!-- Menu Items -->
+            <div class="row">
+                <!-- Kacchi Items -->
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="kacchi">
+                        <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=200&q=80" alt="Basmati Kacchi">
+                        <div class="menu-info">
+                            <h5>Basmati Kacchi Biryani</h5>
+                            <p>Traditional mutton kacchi with premium basmati rice</p>
+                        </div>
+                        <div class="menu-price">৳450</div>
+                        <button class="btn-add-cart" onclick="addToCart('Basmati Kacchi Biryani', 450, 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="kacchi">
+                        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=200&q=80" alt="Special Kacchi">
+                        <div class="menu-info">
+                            <h5>Special Kacchi Platter</h5>
+                            <p>Kacchi with extra meat, egg, and special salad</p>
+                        </div>
+                        <div class="menu-price">৳550</div>
+                        <button class="btn-add-cart" onclick="addToCart('Special Kacchi Platter', 550, 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+
+                <!-- Biryani Items -->
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="biryani">
+                        <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=200&q=80" alt="Chicken Biryani">
+                        <div class="menu-info">
+                            <h5>Chicken Tikka Biryani</h5>
+                            <p>Grilled chicken tikka layered with aromatic rice</p>
+                        </div>
+                        <div class="menu-price">৳380</div>
+                        <button class="btn-add-cart" onclick="addToCart('Chicken Tikka Biryani', 380, 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="biryani">
+                        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=200&q=80" alt="Beef Biryani">
+                        <div class="menu-info">
+                            <h5>Beef Tehari</h5>
+                            <p>Spicy beef chunks with mustard-flavored rice</p>
+                        </div>
+                        <div class="menu-price">৳320</div>
+                        <button class="btn-add-cart" onclick="addToCart('Beef Tehari', 320, 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="biryani">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=200&q=80" alt="Plain Polao">
+                        <div class="menu-info">
+                            <h5>Plain Polao</h5>
+                            <p>Fragrant rice cooked with ghee and mild spices</p>
+                        </div>
+                        <div class="menu-price">৳180</div>
+                        <button class="btn-add-cart" onclick="addToCart('Plain Polao', 180, 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="biryani">
+                        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=200&q=80" alt="Mutton Biryani">
+                        <div class="menu-info">
+                            <h5>Mutton Bhuna Khichuri</h5>
+                            <p>Traditional khichuri with spicy mutton bhuna</p>
+                        </div>
+                        <div class="menu-price">৳420</div>
+                        <button class="btn-add-cart" onclick="addToCart('Mutton Bhuna Khichuri', 420, 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+
+                <!-- Curry Items -->
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="curry">
+                        <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?auto=format&fit=crop&w=200&q=80" alt="Butter Chicken">
+                        <div class="menu-info">
+                            <h5>Butter Chicken</h5>
+                            <p>Creamy tomato-based chicken curry</p>
+                        </div>
+                        <div class="menu-price">৳350</div>
+                        <button class="btn-add-cart" onclick="addToCart('Butter Chicken', 350, 'https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="curry">
+                        <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=200&q=80" alt="Beef Curry">
+                        <div class="menu-info">
+                            <h5>Beef Rezala</h5>
+                            <p>Tender beef in white gravy with yogurt and spices</p>
+                        </div>
+                        <div class="menu-price">৳380</div>
+                        <button class="btn-add-cart" onclick="addToCart('Chicken Tikka Biryani', 380, 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="curry">
+                        <img src="https://images.unsplash.com/photo-1604152135912-04a022e23696?auto=format&fit=crop&w=200&q=80" alt="Fish Curry">
+                        <div class="menu-info">
+                            <h5>Fish Bhuna</h5>
+                            <p>Traditional Bengali fish curry with mustard</p>
+                        </div>
+                        <div class="menu-price">৳300</div>
+                        <button class="btn-add-cart" onclick="addToCart('Fish Bhuna', 300, 'https://images.unsplash.com/photo-1604152135912-04a022e23696?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+
+                <!-- Dessert Items -->
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="dessert">
+                        <img src="https://images.unsplash.com/photo-1549488497-29532f29d5c1?auto=format&fit=crop&w=200&q=80" alt="Firni">
+                        <div class="menu-info">
+                            <h5>Special Firni</h5>
+                            <p>Creamy rice pudding with nuts and rose water</p>
+                        </div>
+                        <div class="menu-price">৳120</div>
+                        <button class="btn-add-cart" onclick="addToCart('Special Firni', 120, 'https://images.unsplash.com/photo-1549488497-29532f29d5c1?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="dessert">
+                        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=200&q=80" alt="Jilapi">
+                        <div class="menu-info">
+                            <h5>Jilapi (Jalebi)</h5>
+                            <p>Crispy sweet spirals soaked in sugar syrup</p>
+                        </div>
+                        <div class="menu-price">৳80</div>
+                        <button class="btn-add-cart" onclick="addToCart('Jilapi (Jalebi)', 80, 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="dessert">
+                        <img src="https://images.unsplash.com/photo-1579306194872-64d3b7bac4c2?auto=format&fit=crop&w=200&q=80" alt="Rasmalai">
+                        <div class="menu-info">
+                            <h5>Rasmalai</h5>
+                            <p>Soft cheese patties in sweetened milk</p>
+                        </div>
+                        <div class="menu-price">৳100</div>
+                        <button class="btn-add-cart" onclick="addToCart('Rasmalai', 100, 'https://images.unsplash.com/photo-1579306194872-64d3b7bac4c2?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+
+                <!-- Beverage Items -->
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="beverage">
+                        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=200&q=80" alt="Lassi">
+                        <div class="menu-info">
+                            <h5>Mango Lassi</h5>
+                            <p>Refreshing yogurt drink with ripe mangoes</p>
+                        </div>
+                        <div class="menu-price">৳90</div>
+                        <button class="btn-add-cart" onclick="addToCart('Mango Lassi', 90, 'https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="beverage">
+                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=200&q=80" alt="Borhani">
+                        <div class="menu-info">
+                            <h5>Spicy Borhani</h5>
+                            <p>Traditional spiced yogurt drink</p>
+                        </div>
+                        <div class="menu-price">৳70</div>
+                        <button class="btn-add-cart" onclick="addToCart('Spicy Borhani', 70, 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in-up">
+                    <div class="menu-item" data-category="beverage">
+                        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=200&q=80" alt="Tea">
+                        <div class="menu-info">
+                            <h5>Special Milk Tea</h5>
+                            <p>Strong milk tea with cardamom and ginger</p>
+                        </div>
+                        <div class="menu-price">৳40</div>
+                        <button class="btn-add-cart" onclick="addToCart('Special Milk Tea', 40, 'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=200&q=80')"><i class="bi bi-cart-plus"></i> Add</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a href="index.html" class="footer-brand">Rosona<span>Mohol</span></a>
+                    <p>Serving authentic flavors since 2009. We bring the taste of traditional cuisine to your table with love and care.</p>
+                    <div class="footer-social mt-3">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="branches.html">Branches</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5>Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-4">
+                    <h5>Contact Info</h5>
+                    <ul class="footer-links">
+                        <li><i class="bi bi-geo-alt-fill me-2"></i> 123 Food Street, Dhaka</li>
+                        <li><i class="bi bi-telephone-fill me-2"></i> +880 1234-567890</li>
+                        <li><i class="bi bi-envelope-fill me-2"></i> info@rosonamohol.com</li>
+                        <li><i class="bi bi-clock-fill me-2"></i> 10:00 AM - 11:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Rosona Mohol. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" onclick="closeCart()"></div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h5><i class="bi bi-cart3 me-2"></i>Your Cart</h5>
+            <button class="btn-close-custom" onclick="closeCart()"><i class="bi bi-x-lg"></i></button>
+        </div>
+        <div class="cart-body">
+            <div class="cart-empty">
+                <i class="bi bi-cart-x"></i>
+                <p>Your cart is empty</p>
+                <small>Add some delicious items!</small>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span class="total-label">Total:</span>
+                <span class="total-amount">৳0</span>
+            </div>
+            <button class="btn-checkout" onclick="alert('Checkout feature coming soon!')">Proceed to Checkout</button>
+            <button class="btn-clear-cart" onclick="clearCart()">Clear Cart</button>
+        </div>
+    </div>
+
+    <!-- Floating Hotline -->
+    <a href="tel:+8801234567890" class="btn-hotline rounded-pill">
+        <i class="bi bi-telephone-fill"></i> Hotline
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
